@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Blend - Cửa Hàng Cà Phê Chất Lượng Cao</title>
+    <meta name="description" content="Trải nghiệm hương vị cà phê đích thực từ Aroma Blend. Thực đơn đa dạng với cà phê pha máy, cà phê truyền thống và trà trái cây.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html" id="navLogo">
+                <i class="bi bi-cup-hot-fill me-2 fs-3 text-primary-gold"></i>
+                <span class="brand-text">AROMA <span class="text-primary-gold">BLEND</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html" id="navHome">Trang Chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu-section" id="navMenu">Thực Đơn</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="admin.html" id="navAdmin">
+                            <i class="bi bi-speedometer2 me-1"></i>Quản Trị
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-center text-white d-flex align-items-center justify-content-center">
+        <div class="hero-overlay"></div>
+        <div class="container position-relative z-1">
+            <h5 class="text-uppercase tracking-wider text-primary-gold mb-3 animate-fade-in-down">Hương Vị Đích Thực</h5>
+            <h1 class="display-3 font-serif mb-4 animate-fade-in">Khởi Đầu Ngày Mới Với Ly Cà Phê Hoàn Hảo</h1>
+            <p class="lead mx-auto mb-5 hero-subtitle animate-fade-in-up">Chúng tôi tuyển chọn những hạt cà phê hảo hạng nhất, rang xay tỉ mỉ để mang đến hương thơm nồng nàn và hậu vị sâu lắng cho mỗi ly cà phê.</p>
+            <a href="#menu-section" class="btn btn-gold btn-lg px-4 py-3 rounded-pill shadow animate-bounce" id="heroBtn">Khám Phá Menu</a>
+        </div>
+    </header>
+
+    <!-- Main Menu Section -->
+    <main class="py-5" id="menu-section">
+        <div class="container">
+            <div class="row mb-5 text-center">
+                <div class="col-lg-6 mx-auto">
+                    <h2 class="section-title font-serif text-dark-brown">Thực Đơn Của Chúng Tôi</h2>
+                    <div class="title-divider mx-auto my-3"></div>
+                    <p class="text-muted">Chọn danh mục bạn yêu thích hoặc tìm kiếm sản phẩm mong muốn bên dưới.</p>
+                </div>
+            </div>
+
+            <!-- Controls (Filters & Search) -->
+            <div class="row g-3 mb-5 align-items-center justify-content-between controls-wrapper p-4 rounded-4 shadow-sm bg-white">
+                <!-- Category Filters -->
+                <div class="col-12 col-md-8">
+                    <div class="d-flex flex-wrap gap-2" id="categoryFilters" role="group" aria-label="Bộ lọc sản phẩm">
+                        <button type="button" class="btn btn-outline-coffee active rounded-pill px-4 py-2" data-category="all" id="filterBtnAll">
+                            <i class="bi bi-grid-fill me-1"></i>Tất cả
+                        </button>
+                        <!-- Dynamic Categories will be injected here -->
+                    </div>
+                </div>
+                <!-- Search Box -->
+                <div class="col-12 col-md-4">
+                    <div class="input-group search-box">
+                        <span class="input-group-text bg-transparent border-end-0 text-muted">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input type="text" id="searchInput" class="form-control border-start-0 ps-0" placeholder="Tìm tên sản phẩm..." aria-label="Tìm kiếm sản phẩm">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div class="text-center py-5 d-none" id="menuLoadingSpinner">
+                <div class="spinner-border text-coffee" role="status" style="width: 3rem; height: 3rem;">
+                    <span class="visually-hidden">Đang tải...</span>
+                </div>
+                <p class="mt-3 text-muted">Đang tải danh sách đồ uống...</p>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4" id="productGrid">
+                <!-- Dynamic products will be injected here -->
+            </div>
+
+            <!-- Empty State -->
+            <div class="text-center py-5 d-none" id="emptyState">
+                <i class="bi bi-search-heart display-1 text-muted"></i>
+                <h3 class="mt-4 text-dark-brown">Không Tìm Thấy Sản Phẩm</h3>
+                <p class="text-muted">Không tìm thấy sản phẩm nào khớp với tìm kiếm của bạn. Vui lòng chọn danh mục khác hoặc thử từ khóa khác.</p>
+                <button class="btn btn-gold rounded-pill px-4 py-2 mt-2" id="resetFiltersBtn">Xem tất cả sản phẩm</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-5 text-white bg-dark-brown">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-cup-hot-fill me-2 fs-3 text-primary-gold"></i>
+                        <span class="fs-4 fw-bold font-serif text-white">AROMA BLEND</span>
+                    </div>
+                    <p class="footer-desc text-muted-gold">Nơi hội tụ tinh hoa cà phê Việt và thế giới. Hãy để mỗi buổi sáng bắt đầu bằng hương vị khó quên tại Aroma Blend.</p>
+                    <div class="social-links d-flex gap-3 mt-4">
+                        <a href="#" class="social-link" id="fbLink"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-link" id="igLink"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-link" id="ytLink"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title text-primary-gold mb-3 font-serif">Thời Gian Mở Cửa</h5>
+                    <ul class="list-unstyled footer-list text-muted-gold">
+                        <li class="mb-2"><i class="bi bi-clock me-2"></i>Thứ 2 - Thứ 6: 07:00 AM - 10:00 PM</li>
+                        <li class="mb-2"><i class="bi bi-clock me-2"></i>Thứ 7 - Chủ Nhật: 08:00 AM - 11:00 PM</li>
+                        <li><i class="bi bi-geo-alt-fill me-2"></i>123 Đường Cổ Điển, Quận 1, TP. Hồ Chí Minh</li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="footer-title text-primary-gold mb-3 font-serif">Liên Hệ & Hỗ Trợ</h5>
+                    <p class="text-muted-gold">Nhập email để nhận thông tin về các chương trình ưu đãi mới nhất.</p>
+                    <div class="input-group mt-3">
+                        <input type="email" class="form-control bg-dark border-secondary text-white" placeholder="Email của bạn..." aria-label="Email nhận tin">
+                        <button class="btn btn-gold" type="button" id="subscribeBtn">Đăng ký</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary opacity-25">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-muted-gold">&copy; 2026 Aroma Blend. Tất cả các quyền được bảo lưu. Môn học: Công nghệ Phần mềm.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <ul class="list-inline mb-0 footer-sublinks">
+                        <li class="list-inline-item"><a href="#" class="text-muted-gold text-decoration-none">Chính sách bảo mật</a></li>
+                        <li class="list-inline-item ms-3"><a href="#" class="text-muted-gold text-decoration-none">Điều khoản sử dụng</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

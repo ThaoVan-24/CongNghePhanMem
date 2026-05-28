@@ -1,0 +1,137 @@
+================================================================================
+BUSINESS INTELLIGENCE REVENUE ANALYSIS REPORT
+================================================================================
+Generated: 2026-05-23 15:43:31
+Period: 2025-05-23 to 2026-05-22
+
+================================================================================
+1. EXECUTIVE SUMMARY - KEY PERFORMANCE INDICATORS (KPIs)
+================================================================================
+
+  Total Revenue:              26,418,374,929 VND
+  Total Orders:                        1,500
+  Unique Customers:                    1,362
+  Average Order Value:            17,612,250 VND
+  Revenue per Customer:           19,396,751 VND
+
+================================================================================
+2. TOP 3 PRODUCTS BY REVENUE
+================================================================================
+
+  Rank  Product Name          Revenue (VND)        Share (%)
+  ----------------------------------------------------------------------------
+  1     Samsung Galaxy S24      3,286,726,295     12.44%
+  2     iPhone 15               2,701,642,814     10.23%
+  3     iPad Air                2,667,533,622     10.10%
+
+================================================================================
+3. TOP 3 PRODUCTS BY QUANTITY SOLD
+================================================================================
+
+  Rank  Product Name          Quantity Sold
+  ------------------------------------------------
+  1     Samsung Galaxy S24           885
+  2     iPhone 15                    782
+  3     Google Pixel 8               763
+
+================================================================================
+4. VIP CUSTOMERS (Top 5%)
+================================================================================
+
+  Total VIP Customers: 69
+  Top 10 VIP Customers:
+
+  Rank  Customer ID    Total Spending (VND)
+  ------------------------------------------------------
+  1.0       9601.0        185,928,228
+  2.0       1593.0        170,046,745
+  3.0       3113.0        151,348,366
+  4.0       8165.0        151,284,726
+  5.0       8833.0        127,304,793
+  6.0       2635.0        124,462,639
+  7.0       8451.0        120,097,980
+  8.0       1352.0        116,614,120
+  9.0       7869.0        115,721,132
+  10.0      4897.0        112,059,846
+
+================================================================================
+5. SALES CHANNEL ANALYSIS
+================================================================================
+
+  Channel    Revenue (VND)       Share (%)
+  ------------------------------------------------------
+  Online      13,236,954,705       50.11%
+  Offline     13,181,420,224       49.89%
+
+================================================================================
+6. REVENUE BY CITY
+================================================================================
+
+  City              Revenue (VND)       Share (%)
+  ------------------------------------------------------------
+  Hà Tĩnh           3,845,917,091       14.56%
+  Cần Thơ           3,767,931,903       14.26%
+  Hải Phòng         3,509,095,440       13.28%
+  TP. Hồ Chí Minh   3,251,271,592       12.31%
+  Đồng Nai          3,164,707,586       11.98%
+  Hà Nội            3,139,437,872       11.88%
+  Đà Nẵng           3,086,003,109       11.68%
+  Bình Dương        2,654,010,336       10.05%
+
+================================================================================
+7. MONTHLY REVENUE TREND
+================================================================================
+
+  Month       Revenue (VND)
+  ----------------------------------------
+  2025-05          629,007,742
+  2025-06        2,190,314,747
+  2025-07        1,781,220,324
+  2025-08        1,915,056,315
+  2025-09        2,512,873,233
+  2025-10        2,476,517,632
+  2025-11        1,858,200,962
+  2025-12        2,348,602,197
+  2026-01        2,882,864,202
+  2026-02        2,215,530,365
+  2026-03        2,156,362,317
+  2026-04        2,101,173,493
+  2026-05        1,350,651,400
+
+================================================================================
+8. BUSINESS INSIGHTS & STRATEGIC RECOMMENDATIONS
+================================================================================
+
+STRATEGIC ANALYSIS FROM BUSINESS INTELLIGENCE PERSPECTIVE:
+
+1. DIGITAL TRANSFORMATION INSIGHTS:
+   • Online channel represents 50.1% of total revenue
+   • The company's digital presence is strong.
+   • Recommendation: Optimize digital strategy investment.
+
+2. GEOGRAPHIC MARKET CONCENTRATION:
+   • Hà Tĩnh is the dominant market with 14.6% of total revenue
+   • Market concentration indicates healthy geographic diversity
+   • Recommendation: Maintain balanced portfolio
+
+3. REVENUE TREND:
+   • Monthly growth rate (recent): -35.7%
+   • Trend direction: Declining trend - intervention needed
+   • Recommendation: Review pricing and promotional strategies
+
+4. CUSTOMER SEGMENTATION:
+   • VIP customers (top 5%) provide significant value concentration
+   • CRM initiatives should prioritize VIP customer retention and satisfaction
+
+5. PRODUCT PORTFOLIO:
+   • Review product mix performance regularly
+   • Consider bundling high-revenue products with volume drivers
+
+EXECUTIVE DECISION SUPPORT:
+→ Focus on optimizing the Online channel for maximum ROI
+→ Develop market expansion strategy for underperforming cities
+→ Implement predictive analytics to forecast seasonal variations
+
+================================================================================
+END OF REPORT
+================================================================================

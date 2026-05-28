@@ -1,0 +1,170 @@
+/* 
+   Aroma Blend - Admin Dashboard Stylesheet 
+   Theme: Professional Coffee Admin Panel
+*/
+
+:root {
+    --color-dark-coffee: #231512;
+    --color-medium-coffee: #36221c;
+    --color-light-coffee: #5c3d2e;
+    --color-primary-gold: #c1a386;
+    --color-accent-gold: #e4b07a;
+    --color-bg-light: #f8f9fa;
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --transition-speed: 0.25s;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: #f5f6f8;
+    color: #333333;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6, .font-serif {
+    font-family: var(--font-serif);
+}
+
+.fs-7 { font-size: 0.85rem !important; }
+.fs-8 { font-size: 0.75rem !important; }
+.max-w-500 { max-width: 500px; }
+
+/* Navbar */
+.bg-dark-coffee {
+    background-color: var(--color-dark-coffee) !important;
+    border-bottom: 2px solid var(--color-light-coffee);
+}
+.text-primary-gold {
+    color: var(--color-primary-gold) !important;
+}
+
+/* Stats Cards */
+.stat-card {
+    border-radius: 12px;
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+}
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06) !important;
+}
+.stat-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bg-coffee-soft { background-color: rgba(92, 61, 46, 0.1); }
+.bg-success-soft { background-color: rgba(40, 167, 69, 0.1); }
+.bg-danger-soft { background-color: rgba(220, 53, 69, 0.1); }
+.bg-primary-soft { background-color: rgba(0, 123, 255, 0.1); }
+.text-coffee { color: var(--color-light-coffee); }
+
+/* Buttons */
+.btn-coffee {
+    background-color: var(--color-light-coffee);
+    color: #ffffff;
+    border: 1px solid var(--color-light-coffee);
+    font-weight: 500;
+    transition: all var(--transition-speed) ease;
+}
+.btn-coffee:hover, .btn-coffee:focus {
+    background-color: var(--color-medium-coffee);
+    border-color: var(--color-medium-coffee);
+    color: #ffffff;
+}
+
+.btn-coffee-submit {
+    background-color: var(--color-light-coffee);
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    transition: background-color var(--transition-speed) ease;
+}
+.btn-coffee-submit:hover {
+    background-color: var(--color-dark-coffee);
+    color: #ffffff;
+}
+
+/* Table Style */
+.table-light-coffee {
+    background-color: #f1ebd9;
+    color: var(--color-dark-coffee);
+}
+.table-light-coffee th {
+    font-weight: 600;
+    border-bottom: 2px solid var(--color-primary-gold);
+}
+#productsTable tbody tr {
+    transition: background-color 0.15s ease;
+}
+#productsTable tbody tr:hover {
+    background-color: rgba(193, 163, 134, 0.05);
+}
+
+.table-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Status Badges */
+.admin-badge {
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: inline-block;
+}
+.badge-active {
+    background-color: rgba(40, 167, 69, 0.15);
+    color: #1e7e34;
+    border: 1px solid rgba(40, 167, 69, 0.2);
+}
+.badge-inactive {
+    background-color: rgba(220, 53, 69, 0.15);
+    color: #bd2130;
+    border: 1px solid rgba(220, 53, 69, 0.2);
+}
+
+/* Image Preview in Modal */
+.image-preview-wrapper {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.img-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Custom Modal header */
+.modal-header.bg-dark-coffee {
+    border-bottom: 2px solid var(--color-primary-gold);
+}
+
+/* Toast Color Classes */
+.toast-success {
+    background-color: #d4edda !important;
+    color: #155724 !important;
+    border-left: 5px solid #28a745 !important;
+}
+.toast-success #toastIcon {
+    color: #28a745;
+}
+.toast-danger {
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+    border-left: 5px solid #dc3545 !important;
+}
+.toast-danger #toastIcon {
+    color: #dc3545;
+}
