@@ -1,5 +1,7 @@
-.venv/
-__pycache__/
-*.pyc
-.idea/
-.vscode/
+# Bỏ qua các file rác
+bin/
+obj/
+.vs/
+*.user
+*.db
+appsettings.Development.json
